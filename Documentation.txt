@@ -1,0 +1,5 @@
+Documentation
+
+Audience : everyone
+This is the basic game as stumble guys where move using WSAD and Jump using SPACE 
+ small game which is enjoyable
